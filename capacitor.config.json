@@ -1,0 +1,9 @@
+{
+  "appId": "com.firezonebd.app",
+  "appName": "FIRE ZONE BD",
+  "webDir": "www",
+  "server": {
+    "url": "https://zone-bd.netlify.app",
+    "cleartext": false
+  }
+}
